@@ -1,4 +1,4 @@
-# Here is the summary for each class of Alto AIoT Academy
+# Here is the summary for Part 1 Class 3 of Alto AIoT Academy
 ## AIoT Academy Part 1 Class 3 - Basic Python
 - Python เป็น programming language หนึ่งที่มีความนิยมสูงเพราะเป็นภาษาที่อ่านง่าย มองทุกอย่างเป็น object หลายบริษัทใช้ Python ในการทำงาน
 - เราสามารถเขียน python ได้ใน IDE เช่น 
